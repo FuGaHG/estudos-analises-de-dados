@@ -1,0 +1,18 @@
+# Estudos de Análise de Dados 📊
+
+Diário de estudos de Análise de Dados do Fabiano Santos.
+Um exercício ou resumo por dia, direto ao ponto.
+
+## Trilha
+
+1. **Python para dados** — listas, dicionários, funções, leitura de arquivos
+2. **pandas** — Series, DataFrames, filtros, groupby, joins, limpeza de dados
+3. **SQL** — SELECT, WHERE, JOIN, GROUP BY, subqueries
+4. **Estatística** — média, mediana, desvio padrão, correlação, probabilidade
+5. **Visualização** — matplotlib e gráficos que contam histórias
+
+## Registro
+
+| Data | Tema | Arquivo |
+|------|------|---------|
+| 2026-12-08 | pandas: primeiro DataFrame e estatísticas descritivas | [dia-01](2026-12/dia-01-pandas-primeiro-dataframe.py) |
