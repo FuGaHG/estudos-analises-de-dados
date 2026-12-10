@@ -17,3 +17,4 @@ Um exercício ou resumo por dia, direto ao ponto.
 |------|------|---------|
 | 2026-12-08 | pandas: primeiro DataFrame e estatísticas descritivas | [dia-01](2026-12/dia-01-pandas-primeiro-dataframe.py) |
 | 2026-12-09 | pandas: filtrando e ordenando dados com loc, iloc e sort_values | [dia-02](2026-12/dia-02-pandas-filtrando-ordenando.py) |
+| 2026-12-10 | pandas: contando valores com value_counts, unique e nunique | [dia-03](2026-12/dia-03-pandas-contando-valores.py) |
