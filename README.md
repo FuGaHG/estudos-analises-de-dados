@@ -20,3 +20,4 @@ Um exercício ou resumo por dia, direto ao ponto.
 | 2026-12-10 | pandas: contando valores com value_counts, unique e nunique | [dia-03](2026-12/dia-03-pandas-contando-valores.py) |
 | 2026-12-12 | pandas: agrupando com groupby (somar e tirar média por grupo) | [dia-04](2026-12/dia-04-pandas-agrupando-groupby.py) |
 | 2026-12-13 | pandas: valores ausentes com isna, dropna e fillna | [dia-05](2026-12/dia-05-pandas-valores-ausentes.py) |
+| 2026-12-14 | pandas: revisão dos primeiros dias (juntando DataFrame, filtros, contagens, groupby e valores ausentes) | [dia-06](2026-12/dia-06-pandas-revisao-primeiros-dias.md) |
