@@ -22,3 +22,4 @@ Um exercício ou resumo por dia, direto ao ponto.
 | 2026-12-13 | pandas: valores ausentes com isna, dropna e fillna | [dia-05](2026-12/dia-05-pandas-valores-ausentes.py) |
 | 2026-12-14 | pandas: revisão dos primeiros dias (juntando DataFrame, filtros, contagens, groupby e valores ausentes) | [dia-06](2026-12/dia-06-pandas-revisao-primeiros-dias.md) |
 | 2026-12-15 | pandas: criando colunas calculadas (total da venda = quantidade x preço) | [dia-07](2026-12/dia-07-pandas-criando-colunas.py) |
+| 2026-12-16 | pandas: trabalhando com datas (to_datetime, extraindo mês e filtrando por período) | [dia-08](2026-12/dia-08-pandas-trabalhando-com-datas.py) |
