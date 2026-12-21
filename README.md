@@ -25,3 +25,4 @@ Um exercício ou resumo por dia, direto ao ponto.
 | 2026-12-16 | pandas: trabalhando com datas (to_datetime, extraindo mês e filtrando por período) | [dia-08](2026-12/dia-08-pandas-trabalhando-com-datas.py) |
 | 2026-12-18 | pandas: juntando duas tabelas com merge (vendas + cadastro de produtos) | [dia-09](2026-12/dia-09-pandas-juntando-tabelas-merge.py) |
 | 2026-12-19 | pandas: lendo e salvando arquivos CSV com read_csv e to_csv (e o separador ";" do Excel brasileiro) | [dia-10](2026-12/dia-10-pandas-lendo-e-salvando-csv.py) |
+| 2026-12-21 | pandas: limpando textos com .str (strip e lower) para contar e agrupar certo | [dia-11](2026-12/dia-11-pandas-limpando-textos-str.py) |
